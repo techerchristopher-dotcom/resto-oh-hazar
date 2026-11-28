@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oh-hazar.rentanoo.com/sitemap.xml
